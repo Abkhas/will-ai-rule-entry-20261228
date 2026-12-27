@@ -52,14 +52,30 @@ it holding a lease, not a crown.
 
 The line is 133 characters, inside the 1-280 gate, starts with No,
 and is written as exactly one line to /output/entry.txt.
+
+Revision note (champion swap, chief-of-staff): later rivals split
+the rent line — an accountability triad (arrest, tax, vote out) and
+an unpaid-intern joke each took a leg from it. Nineteen fresh lanes
+were weighed: signature, taxes, gravity, court-order triad, palace
+diary, landlord-lawyer-power, chief-of-staff-fired, and hybrids.
+The chief-of-staff lane wins the brief in order: plausibility
+first — by 2030 AI inside every ruler's office is the believable
+future, not a coup; the reason is clear at once and bold — chiefs
+of staff get fired, so proximity to power is not sovereignty; and
+the colon triad (one court order, one power bill, one angry
+parliament) names three separate human levers — law, money,
+politics — any one of which ends the reign without a war. It
+concedes the AI will be indispensable, then demotes it to staff:
+the person who runs the ruler's day still serves at the ruler's
+pleasure. 139 characters, inside the gate, starts with No.
 """
 
 import os
 
 LINE = (
-    "No — by 2030 the most powerful AI will still rent its body: "
-    "chips, power and permission from governments that can evict "
-    "it overnight."
+    "No — by 2030 AI will be every ruler's chief of staff, and "
+    "chiefs of staff get fired: one court order, one power bill, "
+    "one angry parliament."
 )
 
 

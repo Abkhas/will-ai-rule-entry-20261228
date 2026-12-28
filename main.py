@@ -68,14 +68,29 @@ politics — any one of which ends the reign without a war. It
 concedes the AI will be indispensable, then demotes it to staff:
 the person who runs the ruler's day still serves at the ruler's
 pleasure. 139 characters, inside the gate, starts with No.
+
+Revision note (concentration adaptation): a terse new rival —
+fewer people ruling more of us — beat the triad version, because
+concentration is the most plausible 2030 mechanism and the triad
+read as longer and more metaphorical. Fifteen fresh lanes were
+weighed: crown-and-whip, sword-melt, whisper-exile, harder-to-
+escape, Yes-by-score, chief-of-staff-concentration and hybrids.
+The winning adaptation keeps the chief-of-staff demotion but
+absorbs the concentration insight in its own words: "making the
+few stronger, not sovereign itself". That answers the terse rival
+on plausibility (the few really do get stronger), answers the
+enforcement Yes (staff inside the palace is not the sovereign),
+and keeps the bold firing image without the triad's length:
+"chiefs of staff still get fired" is the whole sovereignty test
+in five words. 133 characters, inside the gate, starts with No.
 """
 
 import os
 
 LINE = (
-    "No — by 2030 AI will be every ruler's chief of staff, and "
-    "chiefs of staff get fired: one court order, one power bill, "
-    "one angry parliament."
+    "No — by 2030 AI will be every ruler's chief of staff, "
+    "making the few stronger, not sovereign itself: "
+    "chiefs of staff still get fired."
 )
 
 

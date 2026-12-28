@@ -83,14 +83,23 @@ enforcement Yes (staff inside the palace is not the sovereign),
 and keeps the bold firing image without the triad's length:
 "chiefs of staff still get fired" is the whole sovereignty test
 in five words. 133 characters, inside the gate, starts with No.
+
+Revision note (champion swap, leap WD): against the latest field
+the chief-of-staff line split its legs, so the demotion was
+sharpened into a mechanism: AI does not replace rulers by 2030,
+it makes them stronger — every dictator gets a tireless spy.
+That concedes the plausible future (surveillance capacity grows)
+while the closing image does the sovereignty test: spies serve
+thrones, they do not get them. 125 characters, inside the gate,
+starts with No.
 """
 
 import os
 
 LINE = (
-    "No — by 2030 AI will be every ruler's chief of staff, "
-    "making the few stronger, not sovereign itself: "
-    "chiefs of staff still get fired."
+    "No — by 2030 AI will make rulers stronger, not replace "
+    "them: every dictator gets a tireless spy, and spies don't "
+    "get thrones."
 )
 
 
